@@ -7,79 +7,19 @@
     },
     {
       "name": "4% Bullish",
-      "tickers": [
-        "APP",
-        "COHR",
-        "LSCC",
-        "ANET",
-        "VIAV",
-        "BE",
-        "FN",
-        "GNRC",
-        "SITM",
-        "AEIS",
-        "NCLH",
-        "AVGO",
-        "NXPI",
-        "PWR",
-        "APH",
-        "PINS",
-        "IESC",
-        "CIEN",
-        "Q",
-        "ODFL",
-        "ONTO",
-        "BHF",
-        "ENTG",
-        "MP",
-        "BWA",
-        "PLTR"
-      ]
+      "tickers": []
     },
     {
       "name": "Vol Up",
       "tickers": [
-        "LSCC",
-        "CHYM",
-        "DIS",
-        "BE",
-        "WWD",
-        "ITT",
-        "SN",
-        "EL",
-        "ELAN",
-        "CELH",
-        "LYV",
-        "VRSN",
-        "OGS",
-        "PVH",
-        "XYZ",
-        "BHF",
-        "TRGP",
-        "M",
         "AES",
-        "TECH",
-        "SLAB",
-        "F",
-        "JCI",
-        "ALGM",
-        "IPGP",
-        "CNO",
-        "ASH",
-        "NTAP",
-        "SR",
-        "NSC",
-        "MTZ",
-        "FFIN",
-        "MRVL",
-        "DDOG",
-        "VICR",
-        "SNDK"
+        "TECH"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
+        "MRNA",
         "NCLH",
         "ENTG"
       ]
@@ -88,72 +28,32 @@
       "name": "97 Club",
       "tickers": [
         "APP",
-        "ACM",
-        "ROIV",
-        "VNT",
-        "TTWO",
-        "BILL",
-        "NXST",
-        "CLX",
+        "CHTR",
         "KD",
+        "ROIV",
+        "ACM",
+        "VNT",
+        "BILL",
         "CHYM",
+        "NXST",
         "LIVN",
         "DUOL",
+        "SN",
         "ANF",
-        "CMG",
-        "DIS",
-        "CDW"
+        "GKOS",
+        "CLX",
+        "CDW",
+        "BCO",
+        "CMG"
       ]
     },
     {
       "name": "VCS",
-      "tickers": [
-        "PTC",
-        "PAG"
-      ]
+      "tickers": []
     },
     {
       "name": "Pocket Pivot",
-      "tickers": [
-        "APP",
-        "LSCC",
-        "NXST",
-        "BE",
-        "SN",
-        "EL",
-        "TSCO",
-        "ELAN",
-        "ARMK",
-        "FOX",
-        "LSTR",
-        "VFC",
-        "VRSN",
-        "FLS",
-        "OGS",
-        "NCLH",
-        "TOST",
-        "CSL",
-        "PSN",
-        "EXPO",
-        "PINS",
-        "PVH",
-        "APG",
-        "XYZ",
-        "MZTI",
-        "TRGP",
-        "SLAB",
-        "AME",
-        "MANH",
-        "AN",
-        "CCL",
-        "BSY",
-        "DOV",
-        "MLM",
-        "WEX",
-        "WY",
-        "CNO",
-        "CACI"
-      ]
+      "tickers": []
     },
     {
       "name": "PP Count",
@@ -162,7 +62,8 @@
     {
       "name": "Weekly 20%+ Gainers",
       "tickers": [
-        "BE"
+        "BE",
+        "MTZ"
       ]
     }
   ]
