@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "buckets": [
     {
       "name": "21EMA",
@@ -7,53 +7,63 @@
     },
     {
       "name": "4% Bullish",
-      "tickers": []
+      "tickers": [
+        "LSCC",
+        "PANW",
+        "BIIB",
+        "FFIV",
+        "SAIC",
+        "CRWD",
+        "IBM"
+      ]
     },
     {
       "name": "Vol Up",
       "tickers": [
-        "AES",
-        "TECH"
+        "LSCC",
+        "BIIB"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
-        "MRNA",
-        "NCLH",
-        "ENTG"
+        "LSCC",
+        "PANW",
+        "ENTG",
+        "CRWD"
       ]
     },
     {
       "name": "97 Club",
       "tickers": [
+        "LSCC",
         "APP",
-        "CHTR",
-        "KD",
+        "PANW",
+        "FTNT",
+        "OKTA",
+        "GNRC",
         "ROIV",
         "ACM",
         "VNT",
+        "TLN",
         "BILL",
-        "CHYM",
-        "NXST",
-        "LIVN",
-        "DUOL",
-        "SN",
-        "ANF",
-        "GKOS",
-        "CLX",
-        "CDW",
-        "BCO",
-        "CMG"
+        "BIIB",
+        "CHYM"
       ]
     },
     {
       "name": "VCS",
-      "tickers": []
+      "tickers": [
+        "PAG",
+        "PTC"
+      ]
     },
     {
       "name": "Pocket Pivot",
-      "tickers": []
+      "tickers": [
+        "LSCC",
+        "BIIB"
+      ]
     },
     {
       "name": "PP Count",
@@ -62,8 +72,20 @@
     {
       "name": "Weekly 20%+ Gainers",
       "tickers": [
+        "LSCC",
+        "COHR",
+        "PANW",
+        "PWR",
+        "STRL",
+        "MTZ",
+        "VIAV",
+        "ENTG",
         "BE",
-        "MTZ"
+        "CRWD",
+        "TTMI",
+        "DELL",
+        "LITE",
+        "VICR"
       ]
     }
   ]
