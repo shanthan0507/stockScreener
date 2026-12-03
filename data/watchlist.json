@@ -10,18 +10,37 @@
       "tickers": [
         "LSCC",
         "PANW",
+        "FTNT",
+        "OKTA",
         "BIIB",
         "FFIV",
-        "SAIC",
+        "AKAM",
+        "QLYS",
         "CRWD",
-        "IBM"
+        "SAIC",
+        "BAH",
+        "CRS",
+        "IBM",
+        "CELH",
+        "CVLT",
+        "CSCO",
+        "PVH",
+        "MRVL"
       ]
     },
     {
       "name": "Vol Up",
       "tickers": [
         "LSCC",
-        "BIIB"
+        "PANW",
+        "FTNT",
+        "BIIB",
+        "FFIV",
+        "CRWD",
+        "SAIC",
+        "IBM",
+        "RMBS",
+        "FIVE"
       ]
     },
     {
@@ -30,25 +49,27 @@
         "LSCC",
         "PANW",
         "ENTG",
-        "CRWD"
+        "CRWD",
+        "P"
       ]
     },
     {
       "name": "97 Club",
       "tickers": [
-        "LSCC",
         "APP",
+        "LSCC",
         "PANW",
         "FTNT",
-        "OKTA",
-        "GNRC",
         "ROIV",
         "ACM",
         "VNT",
+        "OKTA",
         "TLN",
-        "BILL",
         "BIIB",
-        "CHYM"
+        "BILL",
+        "ENTG",
+        "CHYM",
+        "SN"
       ]
     },
     {
@@ -62,7 +83,15 @@
       "name": "Pocket Pivot",
       "tickers": [
         "LSCC",
-        "BIIB"
+        "PANW",
+        "FTNT",
+        "BIIB",
+        "FFIV",
+        "CHYM",
+        "SAIC",
+        "BAH",
+        "CACI",
+        "IBM"
       ]
     },
     {
@@ -72,20 +101,16 @@
     {
       "name": "Weekly 20%+ Gainers",
       "tickers": [
-        "LSCC",
         "COHR",
+        "LSCC",
         "PANW",
-        "PWR",
+        "FFIV",
+        "ENTG",
         "STRL",
         "MTZ",
-        "VIAV",
-        "ENTG",
         "BE",
         "CRWD",
-        "TTMI",
-        "DELL",
-        "LITE",
-        "VICR"
+        "CRS"
       ]
     }
   ]
