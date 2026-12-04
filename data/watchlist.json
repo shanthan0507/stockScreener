@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "buckets": [
     {
       "name": "21EMA",
@@ -8,90 +8,97 @@
     {
       "name": "4% Bullish",
       "tickers": [
-        "LSCC",
-        "PANW",
         "FTNT",
-        "OKTA",
-        "BIIB",
-        "FFIV",
         "AKAM",
-        "QLYS",
-        "CRWD",
-        "SAIC",
         "BAH",
-        "CRS",
-        "IBM",
-        "CELH",
-        "CVLT",
-        "CSCO",
-        "PVH",
-        "MRVL"
+        "DOCU",
+        "ULTA"
       ]
     },
     {
       "name": "Vol Up",
       "tickers": [
         "LSCC",
-        "PANW",
         "FTNT",
-        "BIIB",
         "FFIV",
-        "CRWD",
         "SAIC",
-        "IBM",
-        "RMBS",
-        "FIVE"
+        "BAH",
+        "DOCU",
+        "AHR",
+        "TKO",
+        "AXTA",
+        "LII",
+        "ULTA",
+        "SNDK",
+        "REG",
+        "CUBE",
+        "F",
+        "COO",
+        "IDCC",
+        "LYB",
+        "HL",
+        "HRL",
+        "VEEV"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
-        "LSCC",
         "PANW",
-        "ENTG",
+        "LSCC",
+        "BIIB",
         "CRWD",
-        "P"
+        "BAH"
       ]
     },
     {
       "name": "97 Club",
       "tickers": [
-        "APP",
-        "LSCC",
         "PANW",
+        "LSCC",
         "FTNT",
-        "ROIV",
-        "ACM",
-        "VNT",
         "OKTA",
-        "TLN",
-        "BIIB",
-        "BILL",
+        "ACM",
+        "ROIV",
         "ENTG",
-        "CHYM",
-        "SN"
+        "BIIB",
+        "ANET",
+        "CRWD",
+        "QLYS",
+        "BILL",
+        "GKOS"
       ]
     },
     {
       "name": "VCS",
       "tickers": [
-        "PAG",
-        "PTC"
+        "BILL"
       ]
     },
     {
       "name": "Pocket Pivot",
       "tickers": [
         "LSCC",
-        "PANW",
         "FTNT",
-        "BIIB",
+        "AKAM",
         "FFIV",
-        "CHYM",
-        "SAIC",
-        "BAH",
+        "NRG",
         "CACI",
-        "IBM"
+        "BAH",
+        "TRGP",
+        "DOCU",
+        "AHR",
+        "TKO",
+        "MZTI",
+        "AXTA",
+        "LIVN",
+        "EW",
+        "PVH",
+        "EGP",
+        "ULTA",
+        "HAE",
+        "CPT",
+        "HRB"
       ]
     },
     {
@@ -101,16 +108,14 @@
     {
       "name": "Weekly 20%+ Gainers",
       "tickers": [
-        "COHR",
-        "LSCC",
         "PANW",
-        "FFIV",
-        "ENTG",
-        "STRL",
-        "MTZ",
+        "LSCC",
+        "FTNT",
+        "AKAM",
         "BE",
+        "FFIV",
         "CRWD",
-        "CRS"
+        "SNDK"
       ]
     }
   ]
