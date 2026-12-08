@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "buckets": [
     {
       "name": "21EMA",
@@ -8,68 +8,58 @@
     {
       "name": "4% Bullish",
       "tickers": [
-        "FTNT",
-        "AKAM",
-        "BAH",
-        "DOCU",
-        "MZTI",
-        "ULTA"
+        "CHTR",
+        "NXST",
+        "CELH"
       ]
     },
     {
       "name": "Vol Up",
       "tickers": [
-        "LSCC",
-        "FTNT",
-        "FFIV",
-        "SAIC",
+        "ACM",
         "BAH",
-        "DOCU",
-        "AHR",
-        "TKO",
-        "AXTA",
-        "LII",
-        "ULTA",
-        "SRE",
-        "SNDK",
-        "DG",
-        "REG",
-        "CUBE",
+        "CHYM",
+        "KHC",
+        "CMCSA",
+        "WH",
+        "VNO",
         "F",
-        "COO",
-        "IDCC",
-        "LYB",
+        "MAT",
+        "DXCM",
         "HL",
-        "HRL",
-        "VEEV"
+        "COIN"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
-        "PANW",
-        "LSCC",
-        "BIIB",
-        "CRWD",
-        "BAH"
+        "CHTR",
+        "BAH",
+        "DIS",
+        "CELH",
+        "CBOE",
+        "DOCS"
       ]
     },
     {
       "name": "97 Club",
       "tickers": [
         "PANW",
-        "LSCC",
         "FTNT",
-        "OKTA",
+        "CHTR",
+        "LSCC",
         "ACM",
-        "ROIV",
-        "ENTG",
-        "BIIB",
-        "ANET",
-        "CRWD",
+        "BAH",
+        "OKTA",
         "QLYS",
-        "BILL",
-        "GKOS"
+        "ANF",
+        "GKOS",
+        "BIIB",
+        "SN",
+        "ROIV",
+        "CDW",
+        "CACI",
+        "BILL"
       ]
     },
     {
@@ -81,33 +71,24 @@
     {
       "name": "Pocket Pivot",
       "tickers": [
-        "LSCC",
-        "FTNT",
-        "AKAM",
-        "FFIV",
-        "NRG",
-        "VC",
-        "CACI",
+        "CHTR",
+        "ACM",
         "BAH",
-        "TRGP",
-        "DOCU",
-        "AHR",
+        "GKOS",
+        "CACI",
+        "NXST",
+        "CHYM",
+        "REGN",
         "TKO",
-        "MZTI",
-        "AXTA",
-        "LIVN",
-        "EW",
-        "PVH",
-        "EGP",
-        "ULTA",
-        "HAE",
-        "BRX",
-        "FOX",
-        "PEN",
-        "CPT",
-        "VRSK",
-        "BC",
-        "HRB"
+        "ELAN",
+        "BDX",
+        "CNX",
+        "WH",
+        "AZO",
+        "APP",
+        "HRB",
+        "SOLV",
+        "PLNT"
       ]
     },
     {
@@ -116,16 +97,7 @@
     },
     {
       "name": "Weekly 20%+ Gainers",
-      "tickers": [
-        "PANW",
-        "LSCC",
-        "FTNT",
-        "AKAM",
-        "BE",
-        "FFIV",
-        "CRWD",
-        "SNDK"
-      ]
+      "tickers": []
     }
   ]
 }
