@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "buckets": [
     {
       "name": "21EMA",
@@ -38,8 +38,10 @@
         "BAH",
         "CSCO",
         "IBM",
+        "DOCU",
         "CMCSA",
         "CHYM",
+        "PAYC",
         "NDAQ",
         "APP",
         "DDOG",
@@ -59,7 +61,8 @@
         "CHWY",
         "MTN",
         "BHF",
-        "CNM"
+        "CNM",
+        "AVAV"
       ]
     },
     {
@@ -115,6 +118,7 @@
         "BAH",
         "QLYS",
         "CSCO",
+        "IBM",
         "REGN",
         "TRGP",
         "CACI",
@@ -137,6 +141,7 @@
         "NYT",
         "OPCH",
         "MORN",
+        "WH",
         "KBR",
         "OLLI",
         "CRL",
