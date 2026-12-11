@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "buckets": [
     {
       "name": "21EMA",
@@ -8,54 +8,32 @@
     {
       "name": "4% Bullish",
       "tickers": [
-        "AAON",
-        "CHWY",
-        "CMG",
-        "AVAV",
-        "OC",
-        "MP",
-        "TDG",
-        "MU",
-        "VMC"
+        "CPRT"
       ]
     },
     {
       "name": "Vol Up",
       "tickers": [
-        "LSCC",
-        "ACM",
-        "AAON",
-        "CHWY",
-        "AVAV",
-        "OC",
-        "CASY",
-        "NOV",
-        "GPC",
-        "VNO",
-        "MU",
-        "IVZ",
-        "TKR",
-        "VMC",
-        "SNPS",
-        "CTRE",
-        "SPG",
-        "DTE",
-        "ASH",
-        "TOL",
-        "FHN",
-        "LULU",
-        "IP",
-        "THO",
-        "COIN"
+        "BAH",
+        "PINS",
+        "KHC",
+        "VRSK",
+        "SLAB",
+        "CPRT",
+        "AZO",
+        "AVGO",
+        "LAD"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
         "CHTR",
+        "BAH",
+        "PSN",
         "CHWY",
         "APP",
-        "CELH",
+        "SNPS",
         "HAS"
       ]
     },
@@ -64,18 +42,19 @@
       "tickers": [
         "FTNT",
         "PANW",
-        "QLYS",
         "CHTR",
         "BAH",
-        "ACM",
-        "BIIB",
-        "OKTA",
-        "DBX",
+        "QLYS",
         "PSN",
-        "CHWY",
+        "BIIB",
+        "ANF",
+        "ACM",
         "BILL",
-        "REGN",
-        "CMG"
+        "CACI",
+        "DBX",
+        "CHWY",
+        "DIS",
+        "SN"
       ]
     },
     {
@@ -83,65 +62,27 @@
       "tickers": [
         "BILL",
         "PAG",
-        "PTC"
+        "PTC",
+        "OPCH"
       ]
     },
     {
       "name": "Pocket Pivot",
       "tickers": [
-        "AKAM",
-        "CHTR",
-        "AXON",
-        "CSCO",
-        "ACM",
-        "AAON",
+        "BAH",
         "PSN",
-        "CHWY",
-        "CMG",
-        "AVAV",
-        "OC",
+        "APP",
         "LYV",
-        "FCN",
-        "ELAN",
-        "TEX",
-        "ITT",
-        "MOH",
-        "CASY",
-        "NOV",
-        "APG",
-        "MLM",
-        "CME",
-        "ICE",
-        "TDG",
-        "RBC",
-        "NCLH",
-        "H",
-        "NYT",
-        "GPC",
+        "PINS",
+        "KHC",
+        "KBR",
+        "VRSK",
+        "SLAB",
+        "BR",
         "TXNM",
-        "ABNB",
-        "FLR",
-        "IVZ",
-        "TKR",
-        "VMC",
-        "WY",
-        "MAS",
-        "AMT",
-        "NBIX",
-        "AEP",
-        "SNPS",
-        "HAS",
-        "CTRE",
-        "LNT",
-        "RCL",
-        "DTE",
-        "RRX",
-        "CNX",
-        "CCL",
-        "KRG",
-        "ARES",
-        "ASH",
-        "MOS"
+        "SJM",
+        "CHD",
+        "SARO"
       ]
     },
     {
@@ -151,9 +92,8 @@
     {
       "name": "Weekly 20%+ Gainers",
       "tickers": [
-        "CHTR",
-        "CHWY",
-        "AVAV"
+        "AVAV",
+        "CHWY"
       ]
     }
   ]
