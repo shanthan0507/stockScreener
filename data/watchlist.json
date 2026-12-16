@@ -19,7 +19,9 @@
     },
     {
       "name": "97 Club",
-      "tickers": []
+      "tickers": [
+        "HUBB"
+      ]
     },
     {
       "name": "VCS",
