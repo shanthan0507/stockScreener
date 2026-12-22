@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "buckets": [
     {
       "name": "21EMA",
@@ -8,33 +8,47 @@
     {
       "name": "4% Bullish",
       "tickers": [
-        "NOVT",
-        "VST",
-        "SPXC",
-        "JEF"
+        "MP"
       ]
     },
     {
       "name": "Vol Up",
       "tickers": [
-        "VST",
-        "SPXC",
-        "KBR",
-        "TPR",
-        "THO"
+        "MP",
+        "PAYX"
       ]
     },
     {
       "name": "Momentum 97",
-      "tickers": []
+      "tickers": [
+        "CHWY",
+        "TKO",
+        "NYT",
+        "TREX",
+        "PLNT"
+      ]
     },
     {
       "name": "97 Club",
       "tickers": [
         "LSCC",
+        "AVAV",
+        "FTNT",
+        "CHWY",
+        "PANW",
+        "FFIV",
+        "CHTR",
+        "CSCO",
         "P",
+        "APP",
+        "BAH",
+        "ANF",
         "PLTR",
-        "PANW"
+        "ANET",
+        "CACI",
+        "META",
+        "CRWD",
+        "TKO"
       ]
     },
     {
@@ -44,23 +58,7 @@
     {
       "name": "Pocket Pivot",
       "tickers": [
-        "PLTR",
-        "RDDT",
-        "VST",
-        "MOS",
-        "SPXC",
-        "MSM",
-        "RKT",
-        "HONA",
-        "TEL",
-        "SBAC",
-        "SHC",
-        "UHS",
-        "MA",
-        "MCD",
-        "TPR",
-        "ROL",
-        "RYAN"
+        "MP"
       ]
     },
     {
@@ -69,14 +67,7 @@
     },
     {
       "name": "Weekly 20%+ Gainers",
-      "tickers": [
-        "AMD",
-        "BE",
-        "CEG",
-        "CIEN",
-        "DDOG",
-        "FLEX"
-      ]
+      "tickers": []
     }
   ]
 }
