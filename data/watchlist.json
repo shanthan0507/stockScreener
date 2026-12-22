@@ -8,17 +8,9 @@
     {
       "name": "4% Bullish",
       "tickers": [
-        "CHWY",
         "NOVT",
-        "CORT",
         "VST",
-        "CAR",
-        "CLF",
         "SPXC",
-        "GM",
-        "FOX",
-        "F",
-        "CSGP",
         "JEF"
       ]
     },
@@ -27,40 +19,22 @@
       "tickers": [
         "VST",
         "SPXC",
-        "GM",
         "KBR",
-        "CG",
         "TPR",
-        "DLB",
-        "THO",
-        "GIS"
+        "THO"
       ]
     },
     {
       "name": "Momentum 97",
-      "tickers": [
-        "CHWY",
-        "TKO",
-        "NYT",
-        "CSGP"
-      ]
+      "tickers": []
     },
     {
       "name": "97 Club",
       "tickers": [
         "LSCC",
-        "AVAV",
-        "FTNT",
-        "AXON",
-        "FFIV",
         "P",
-        "CSCO",
         "PLTR",
-        "CHWY",
-        "PANW",
-        "APP",
-        "ANET",
-        "CHTR"
+        "PANW"
       ]
     },
     {
@@ -70,26 +44,17 @@
     {
       "name": "Pocket Pivot",
       "tickers": [
-        "CSCO",
         "PLTR",
-        "MPWR",
         "RDDT",
         "VST",
-        "FLR",
         "MOS",
-        "GMED",
         "SPXC",
-        "GM",
         "MSM",
         "RKT",
         "HONA",
-        "F",
-        "CCI",
-        "AMZN",
         "TEL",
         "SBAC",
         "SHC",
-        "AM",
         "UHS",
         "MA",
         "MCD",
@@ -104,7 +69,14 @@
     },
     {
       "name": "Weekly 20%+ Gainers",
-      "tickers": []
+      "tickers": [
+        "AMD",
+        "BE",
+        "CEG",
+        "CIEN",
+        "DDOG",
+        "FLEX"
+      ]
     }
   ]
 }
