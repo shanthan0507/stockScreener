@@ -8,22 +8,28 @@
     {
       "name": "4% Bullish",
       "tickers": [
+        "KBR",
         "MP"
       ]
     },
     {
       "name": "Vol Up",
       "tickers": [
+        "KBR",
         "MP",
-        "PAYX"
+        "CTRE",
+        "PAYX",
+        "BSY",
+        "TTC",
+        "KBH"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
-        "CHWY",
         "TKO",
         "NYT",
+        "CPRT",
         "TREX",
         "PLNT"
       ]
@@ -34,12 +40,12 @@
         "LSCC",
         "AVAV",
         "FTNT",
-        "CHWY",
         "PANW",
         "FFIV",
+        "CHWY",
         "CHTR",
-        "CSCO",
         "P",
+        "CSCO",
         "APP",
         "BAH",
         "ANF",
@@ -47,7 +53,7 @@
         "ANET",
         "CACI",
         "META",
-        "CRWD",
+        "CELH",
         "TKO"
       ]
     },
@@ -58,7 +64,32 @@
     {
       "name": "Pocket Pivot",
       "tickers": [
-        "MP"
+        "PLTR",
+        "RDDT",
+        "RMBS",
+        "NTAP",
+        "MP",
+        "FLEX",
+        "MSM",
+        "HPQ",
+        "MTSI",
+        "AHR",
+        "SPXC",
+        "MCHP",
+        "TEX",
+        "ARMK",
+        "SUI",
+        "AMZN",
+        "ROIV",
+        "CR",
+        "HCA",
+        "UHS",
+        "CTRE",
+        "PCAR",
+        "CAH",
+        "TREX",
+        "DTE",
+        "BAX"
       ]
     },
     {
