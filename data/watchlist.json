@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "buckets": [
     {
       "name": "21EMA",
@@ -7,23 +7,19 @@
     },
     {
       "name": "4% Bullish",
-      "tickers": [
-        "DLTR"
-      ]
+      "tickers": []
     },
     {
       "name": "Vol Up",
       "tickers": [
-        "MP",
-        "TPR",
-        "CAR"
+        "MP"
       ]
     },
     {
       "name": "Momentum 97",
       "tickers": [
-        "DUOL",
-        "ANF",
+        "NUE",
+        "DG",
         "DLTR",
         "HOG"
       ]
@@ -34,17 +30,20 @@
         "LSCC",
         "FTNT",
         "FFIV",
-        "PANW",
         "CSCO",
-        "P",
-        "ANET",
-        "AVGO",
         "CHWY",
+        "AKAM",
+        "ANET",
+        "P",
+        "PANW",
+        "BAH",
+        "PLTR",
+        "CHTR",
         "APP",
         "TLN",
         "ATI",
-        "BAH",
-        "CHTR"
+        "QLYS",
+        "BIIB"
       ]
     },
     {
@@ -55,13 +54,7 @@
     },
     {
       "name": "Pocket Pivot",
-      "tickers": [
-        "MTZ",
-        "GNRC",
-        "DLTR",
-        "TPR",
-        "CAR"
-      ]
+      "tickers": []
     },
     {
       "name": "PP Count",
