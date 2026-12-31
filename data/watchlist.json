@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "buckets": [
     {
       "name": "21EMA",
@@ -7,29 +7,66 @@
     },
     {
       "name": "4% Bullish",
-      "tickers": []
+      "tickers": [
+        "FCX"
+      ]
     },
     {
       "name": "Vol Up",
-      "tickers": []
+      "tickers": [
+        "FCX",
+        "EQH"
+      ]
     },
     {
       "name": "Momentum 97",
-      "tickers": []
+      "tickers": [
+        "FTNT",
+        "PANW",
+        "BAH",
+        "DUOL",
+        "GEN",
+        "CBOE",
+        "ACN"
+      ]
     },
     {
       "name": "97 Club",
       "tickers": [
-        "GHC"
+        "FTNT",
+        "LSCC",
+        "FFIV",
+        "CSCO",
+        "CHWY",
+        "AKAM",
+        "PANW",
+        "BAH",
+        "CVLT",
+        "P",
+        "QLYS",
+        "OKTA",
+        "APP",
+        "CHTR",
+        "BIIB",
+        "PLTR",
+        "DUOL",
+        "ANET",
+        "CPRT",
+        "CRWD"
       ]
     },
     {
       "name": "VCS",
-      "tickers": []
+      "tickers": [
+        "BILL",
+        "ASH"
+      ]
     },
     {
       "name": "Pocket Pivot",
-      "tickers": []
+      "tickers": [
+        "FCX"
+      ]
     },
     {
       "name": "PP Count",
