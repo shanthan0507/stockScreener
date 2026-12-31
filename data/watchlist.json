@@ -7,10 +7,7 @@
     },
     {
       "name": "4% Bullish",
-      "tickers": [
-        "OKTA",
-        "CVLT"
-      ]
+      "tickers": []
     },
     {
       "name": "Vol Up",
@@ -18,57 +15,21 @@
     },
     {
       "name": "Momentum 97",
-      "tickers": [
-        "FTNT",
-        "CSCO",
-        "PANW",
-        "BAH",
-        "OKTA",
-        "GEN",
-        "MRNA"
-      ]
+      "tickers": []
     },
     {
       "name": "97 Club",
       "tickers": [
-        "LSCC",
-        "FTNT",
-        "FFIV",
-        "CSCO",
-        "CHWY",
-        "PANW",
-        "AKAM",
-        "BAH",
-        "P",
-        "QLYS",
-        "OKTA",
-        "CHTR",
-        "CVLT",
-        "ANET",
-        "BIIB",
-        "PLTR",
-        "CRWD",
-        "APP",
-        "CACI",
-        "TLN"
+        "GHC"
       ]
     },
     {
       "name": "VCS",
-      "tickers": [
-        "ASH",
-        "OPCH",
-        "BILL"
-      ]
+      "tickers": []
     },
     {
       "name": "Pocket Pivot",
-      "tickers": [
-        "OKTA",
-        "CVLT",
-        "PLTR",
-        "ABT"
-      ]
+      "tickers": []
     },
     {
       "name": "PP Count",
