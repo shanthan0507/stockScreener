@@ -7,66 +7,29 @@
     },
     {
       "name": "4% Bullish",
-      "tickers": [
-        "FCX"
-      ]
+      "tickers": []
     },
     {
       "name": "Vol Up",
-      "tickers": [
-        "FCX",
-        "EQH"
-      ]
+      "tickers": []
     },
     {
       "name": "Momentum 97",
-      "tickers": [
-        "FTNT",
-        "PANW",
-        "BAH",
-        "DUOL",
-        "GEN",
-        "CBOE",
-        "ACN"
-      ]
+      "tickers": []
     },
     {
       "name": "97 Club",
       "tickers": [
-        "FTNT",
-        "LSCC",
-        "FFIV",
-        "CSCO",
-        "CHWY",
-        "AKAM",
-        "PANW",
-        "BAH",
-        "CVLT",
-        "P",
-        "QLYS",
-        "OKTA",
-        "APP",
-        "CHTR",
-        "BIIB",
-        "PLTR",
-        "DUOL",
-        "ANET",
-        "CPRT",
-        "CRWD"
+        "TXCP"
       ]
     },
     {
       "name": "VCS",
-      "tickers": [
-        "BILL",
-        "ASH"
-      ]
+      "tickers": []
     },
     {
       "name": "Pocket Pivot",
-      "tickers": [
-        "FCX"
-      ]
+      "tickers": []
     },
     {
       "name": "PP Count",
